@@ -13,3 +13,5 @@ Download link:
 For 64-bit Android phones.
 
 > **Beta:** This is an early test version. Birthday reminder notifications aren't included yet. Found a bug or have an idea? [Open an issue](https://github.com/AshbornMusashi/days-that-count-app/issues).
+
+Send feedback on [WhatsApp](https://wa.me/26879276998).
